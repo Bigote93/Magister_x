@@ -125,3 +125,4 @@ Variable sociodemográfica que permite estimar poder adquisitivo y potencial de 
 * _**Kidhome**_: Si tiene hijos en casa
 
 * _**Teenhome**_: Si tiene adolecentes en casa
+# Magister_x
